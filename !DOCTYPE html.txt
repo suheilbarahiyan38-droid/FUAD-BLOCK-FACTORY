@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FUAD BLOCK FACTORY</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product h3 {
+      margin-bottom: 10px;
+    }
+    .contact {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FUAD BLOCK FACTORY</h1>
+    <p>Strong Blocks, Strong Foundations</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      At <strong>FUAD BLOCK FACTORY</strong>, we specialize in producing high-quality concrete blocks for construction.
+      Our blocks are durable, affordable, and perfect for all kinds of building projects.
+    </p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product">
+        <h3>Hollow Blocks</h3>
+        <p>Lightweight, durable, and ideal for walls and buildings.</p>
+      </div>
+      <div class="product">
+        <h3>Solid Blocks</h3>
+        <p>Strong blocks designed for heavy-duty construction projects.</p>
+      </div>
+      <div class="product">
+        <h3>Paving Blocks</h3>
+        <p>Perfect for driveways, compounds, and outdoor flooring.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone/WhatsApp: <a href="https://wa.me/255746135232" style="color: #1abc9c; text-decoration: none;">+255 746 135 232</a></p>
+    <p>📍 Location: Your Factory Address Here</p>
+    <p>✉️ Email: yourname@example.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 FUAD BLOCK FACTORY. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
